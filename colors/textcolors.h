@@ -1,0 +1,25 @@
+#ifndef TEXTCOLORS
+#define TEXTCOLORS
+
+#define RESET_TXT "\033[0m"
+#define TEXT_BLACK "\033[30m"
+#define TEXT_RED "\033[31m"
+#define TEXT_GREEN "\033[32m"
+#define TEXT_YELLOW "\033[33m"
+#define TEXT_BLUE "\033[34m"
+#define TEXT_MAGENTA "\033[35m"
+#define TEXT_CYAN "\033[36m"
+#define TEXT_WHITE "\033[37m"
+#define TEXT_DEFAULT "\033[39m"
+#define TEXT_BRIGHT_BLACK "\033[90m"
+#define TEXT_BRIGHT_RED "\033[91m"
+#define TEXT_BRIGHT_GREEN "\033[92m"
+#define TEXT_BRIGHT_YELLOW "\033[93m"
+#define TEXT_BRIGHT_BLUE "\033[94m"
+#define TEXT_BRIGHT_MAGENTA "\033[95m"
+#define TEXT_BRIGHT_CYAN "\033[96m"
+#define TEXT_BRIGHT_WHITE "\033[97m"
+#define TEXT_BRIGHT_DEFAULT "\033[99m"
+#define TEXT_RESET "\033[0m"
+
+#endif // TEXTCOLORS
